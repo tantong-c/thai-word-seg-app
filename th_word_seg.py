@@ -5,7 +5,7 @@ import io
 import zipfile
 
 # --- UI Setup ---
-st.set_page_config(page_title="Thai Word Segmenter", page_icon="📝")
+st.set_page_config(page_title="Thai Word Segmenter", page_icon="✂️")
 
 # --- 🎨 1. ปรับ Theme เป็นสีสว่างแบบถนอมสายตา (Soft Light) ---
 st.markdown("""
@@ -27,7 +27,7 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-st.title("📝 โปรแกรมตัดคำภาษาไทย (Batch Process) -- Thai Word Segmenter")
+st.title("✂️ โปรแกรมตัดคำภาษาไทย (Batch Process) -- Thai Word Segmenter")
 st.write("อัปโหลดไฟล์ .txt หลายๆ ไฟล์ เพื่อตัดคำด้วย `pythainlp` และดาวน์โหลดผลลัพธ์เป็นไฟล์ Zip")
 st.write("Upload multiple .txt files to perform word segmentation using `pythainlp` and download the results as a Zip file.")
 
@@ -39,7 +39,8 @@ engine = st.sidebar.selectbox(
     "Select Engine", ["newmm", "longest", "multi_cut"])
 separator = st.sidebar.text_input("ตัวคั่นคำ (Separator)", value="|")
 
-st.sidebar.link_button("Mini Antconc App", "https://www.google.com")
+st.sidebar.link_button(
+    "Mini AntConc App", "https://mini-antconc-all-in-one-app-ufyxpd5sstrptfvl7koufd.streamlit.app/")
 
 # --- File Uploader ---
 uploaded_files = st.file_uploader(
