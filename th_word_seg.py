@@ -40,7 +40,7 @@ engine = st.sidebar.selectbox(
 separator = st.sidebar.text_input("ตัวคั่นคำ (Separator)", value="|")
 
 st.sidebar.link_button(
-    "Mini AntConc App", "https://mini-antconc-all-in-one-app-ufyxpd5sstrptfvl7koufd.streamlit.app/")
+    "Mini AntConc App", "https://mini-antconc-all-in-one-app.streamlit.app/")
 
 # --- File Uploader ---
 uploaded_files = st.file_uploader(
